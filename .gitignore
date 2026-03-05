@@ -1,0 +1,20 @@
+# Wine prefix (created by setup_libday_prefix.sh)
+fallen-haven-liberation-day-win32/
+
+# GOG installer (proprietary, not redistributable)
+*.exe
+*.EXE
+
+# Local winetricks copy
+winetricks
+
+# Wine AppImage and extracted contents
+*.AppImage
+squashfs-root/
+wine-appimage/
+
+# Logs and temp files
+*.log
+nohup.out
+.postinstall_done
+setup_fallen_haven_liberation_day_1.0_(21608).exe
